@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="dye-eureka" />
+        <module name="dye-service-common" />
+        <module name="dye-service-plan" />
+        <module name="dye-service-base" />
+        <module name="dye-service-process" />
+        <module name="dye-service-report" />
+        <module name="dye-service-security" />
+        <module name="dye-service-info" />
+        <module name="dye-gateway" />
+        <module name="dye-common" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="dye-service-leave" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="dye-common" options="-parameters" />
+      <module name="dye-eureka" options="-parameters" />
+      <module name="dye-gateway" options="-parameters" />
+      <module name="dye-service-base" options="-parameters" />
+      <module name="dye-service-common" options="-parameters" />
+      <module name="dye-service-info" options="-parameters" />
+      <module name="dye-service-leave" options="-parameters" />
+      <module name="dye-service-plan" options="-parameters" />
+      <module name="dye-service-process" options="-parameters" />
+      <module name="dye-service-report" options="-parameters" />
+      <module name="dye-service-security" options="-parameters" />
+    </option>
+  </component>
+</project>

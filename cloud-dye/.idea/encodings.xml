@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/dye-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-eureka/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-eureka/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-base/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-base/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-info/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-info/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-plan/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-plan/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-process/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-process/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-report/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-report/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-security/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/dye-service-security/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
